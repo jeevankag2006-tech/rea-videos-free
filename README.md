@@ -1,3 +1,5 @@
+[![Trendshift](https://img.shields.io/badge/Trendshift-View%20Repository-635BFF?style=for-the-badge)](https://trendshift.io/repositories/430993)
+
 <div align="center">
   <img src="docs/brand/free-banner.svg" width="1000" alt="REA Videos Free — terminal-first video intelligence" />
 
