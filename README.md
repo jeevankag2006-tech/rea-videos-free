@@ -325,7 +325,7 @@ Contributions, reproducible bug reports and documentation improvements are welco
 
 ## License and attribution
 
-REA Videos Free is an independently maintained community edition, licensed under [Apache 2.0](LICENSE). **Jeevan V** maintains this edition and its added Terminal/Flow workflows. Original upstream authorship, copyright and modification notices are retained in [NOTICE](NOTICE), [LICENSE](LICENSE) and [upstream documentation](README.upstream.md). This is not an official Google product or the original upstream release.
+REA Videos Free is an independently maintained community edition, licensed under [Apache 2.0](LICENSE). **Jeevan V** maintains this edition and its added Terminal/Flow workflows. Original upstream authorship, copyright and modification notices are retained in [NOTICE](NOTICE) and [LICENSE](LICENSE). This is not an official Google product or the original upstream release.
 
 ---
 
