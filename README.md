@@ -115,6 +115,6 @@ tests/              Offline workflow tests
 
 ## Attribution and license
 
-REA Videos Free is an independently maintained derivative of [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video), licensed under Apache 2.0. Original copyright and notices are preserved in [NOTICE](NOTICE) and [LICENSE](LICENSE). **Jeevan V** maintains this edition and its added Terminal/Flow workflow. It is not the original upstream repository or an official Google product. Upstream documentation is retained for reference in [README.upstream.md](README.upstream.md); its sample media is not bundled here and its popularity or service links are not claims about this edition.
+**REA Videos Free** is an open-source AI video analysis and generation toolkit maintained by **Jeevan V**. Licensed under Apache 2.0. See [NOTICE](NOTICE) and [LICENSE](LICENSE) for upstream attribution.
 
 Use only content you have permission to analyze, generate from and redistribute. See [security](SECURITY.md) and [contribution guidelines](CONTRIBUTING.md).
