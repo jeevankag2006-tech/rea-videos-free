@@ -7,7 +7,7 @@
 需要 Python ≥ 3.10 和 ffmpeg（macOS：`brew install ffmpeg`；Ubuntu：`apt install ffmpeg`）。
 
 ```bash
-git clone <本仓库> && cd rea-video
+git clone https://github.com/jeevankag2006-tech/rea-videos-free && cd rea-videos-frees-free
 pip install -e ".[ocr]"          # numpy / opencv / pillow / pyyaml / onnxruntime + 可选 OCR
 rea-video --help
 bash scripts/install_skill.sh    # 可选：装 CLI 并把 skill 链接到 ~/.claude/skills、~/.codex/skills、~/.agents/skills
@@ -19,8 +19,8 @@ bash scripts/install_skill.sh    # 可选：装 CLI 并把 skill 链接到 ~/.cl
 Claude Code 也可以按插件装 skill（CLI 仍需 `pip install`，skill 第一步会检查）：
 
 ```text
-/plugin marketplace add JuneYaooo/rea-video
-/plugin install rea-video@rea-video
+/plugin marketplace add jeevankag2006-tech/rea-videos-free
+/plugin install rea-videos-free@rea-videos-free
 ```
 
 首次拆解会自动下载约 67 MB 的人声分离模型（`~/.cache/rea-video/models`）。一条 30 秒视频不开 VLM 约 1 分钟出结果。

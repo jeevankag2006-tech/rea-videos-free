@@ -1,6 +1,6 @@
 # REA Videos Free — maintained by Jeevan V
 
-Use `rea-videos-free` for analysis and `rea-flow` for optional credit-aware generation. The following inherited agent instructions use the supported `rea-video` compatibility command. Attribution: JuneYaooo/rea-video.
+Use `rea-videos-free` for analysis and `rea-flow` for optional credit-aware generation. The following inherited agent instructions use the supported `rea-video` compatibility command. Upstream attribution is recorded in NOTICE.
 
 # rea-video：给 Agent 的说明
 

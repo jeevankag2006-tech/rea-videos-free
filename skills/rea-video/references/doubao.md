@@ -15,4 +15,4 @@
 ## 用户要用时：帮他接上
 
 1. 请用户下载豆包电脑版并登录，切到工作模式。网页版和手机 App 用不了工作模式。
-2. 给用户一段可以直接复制的话，贴进豆包工作模式：写清装 rea-video（`安装 https://github.com/JuneYaooo/rea-video`）、参考视频路径、报告路径、要换成什么。
+2. 给用户一段可以直接复制的话，贴进豆包工作模式：写清装 rea-video（`安装 https://github.com/jeevankag2006-tech/rea-videos-free`）、参考视频路径、报告路径、要换成什么。

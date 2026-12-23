@@ -1,7 +1,7 @@
 {
   "name": "rea-videos-free",
   "version": "0.1.1",
-  "description": "REA Videos Free: video forensics, VIDEO.md reports and credit-aware remake workflows. Maintained by Jeevan V; derived from JuneYaooo/rea-video.",
+  "description": "REA Videos Free: video forensics, open VIDEO.md reports and credit-aware AI video workflows. Maintained by Jeevan V. Upstream attribution: NOTICE.",
   "author": {
     "name": "Jeevan V"
   },
