@@ -1,0 +1,80 @@
+{
+  "style": "Original fictional Indian adult friends Ananya (pink kurta, long black hair) and Priya (blue kurta, tied hair). Photorealistic vertical Hindi lifestyle/cooking reel; natural light, no logos, no subtitles. Consistent clothing.",
+  "scenes": [
+    {
+      "duration": 10,
+      "prompt": "Two original adult college friends sit on a bench; one is upset, the other asks why.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "She comforts her friend and promises a favorite snack.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Helmeted lead rides a scooter on an Indian city street.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "She arrives home and prepares kitchen ingredients.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Mix flour, salt and water in a steel bowl.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Knead smooth dough on the counter.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Mash boiled potatoes in a bowl.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Add chilli, coriander, spices and salt.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Mix the potato filling.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Roll the dough into thin sheets.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Fill and fold patties carefully.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Fry patties in hot oil with golden bubbles.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Turn golden brown patties and serve.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Present homemade patties to her friend, who smiles.",
+      "max_credits": 10
+    },
+    {
+      "duration": 6,
+      "prompt": "Close up of crispy aloo patties and chutney, happy ending.",
+      "max_credits": 6
+    }
+  ]
+}

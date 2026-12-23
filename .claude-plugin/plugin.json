@@ -1,0 +1,17 @@
+{
+  "name": "rea-videos-free",
+  "version": "0.1.1",
+  "description": "REA Videos Free: video forensics, VIDEO.md reports and credit-aware remake workflows. Maintained by Jeevan V; derived from JuneYaooo/rea-video.",
+  "author": {
+    "name": "Jeevan V"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "forensics",
+    "ai-video",
+    "remake",
+    "magic",
+    "highlights"
+  ]
+}

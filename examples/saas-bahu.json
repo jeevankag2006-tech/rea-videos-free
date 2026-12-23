@@ -1,0 +1,35 @@
+{
+  "style": "Photorealistic Indian family short film. Vertical portrait. Original fictional adults, same house. Bahu: 25, yellow salwar kameez, long black hair, red bindi. Saasu Maa: 55, green saree with gold border, hair in a bun. Natural spoken Hindi, warm cinematic light, realistic acting, no logos or subtitles. Keep clothing and voices consistent.",
+  "scenes": [
+    {
+      "duration": 10,
+      "prompt": "Bahu struggles to make round rotis and says: \"Pata nahi mummy ji ko meri roti pasand aayegi ya nahi.\"",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Saasu Maa enters. Bahu says: \"Maaf karna mummy ji, mujhse roti gol nahi bani.\"",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Saasu Maa smiles, helps roll the dough and says: \"Arey beta, galtiyon se hi toh seekhte hain.\"",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Both cook together. Bahu: \"Mujhe laga aap mujhse naraz hain.\" Saasu Maa: \"Main tumse naraz kyun houngi, beta?\"",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Saasu Maa places her hand on Bahu’s head and says: \"Tu sirf meri bahu nahi, meri beti hai.\" They hug.",
+      "max_credits": 10
+    },
+    {
+      "duration": 10,
+      "prompt": "Both eat together, smiling. Female narration: \"Rishte naam se nahi, pyaar se bante hain.\"",
+      "max_credits": 10
+    }
+  ]
+}

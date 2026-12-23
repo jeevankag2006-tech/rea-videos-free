@@ -1,0 +1,37 @@
+{
+  "name": "rea-videos-free",
+  "version": "0.1.1",
+  "description": "REA Videos Free: video forensics, VIDEO.md reports and credit-aware remake workflows. Maintained by Jeevan V; derived from JuneYaooo/rea-video.",
+  "author": {
+    "name": "Jeevan V"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "forensics",
+    "ai-video",
+    "remake",
+    "magic",
+    "highlights"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "REA Videos Free",
+    "shortDescription": "See how a video was made and get a remake plan / 拆解视频怎么做的，给出复刻方案",
+    "longDescription": "Judges each shot (live action, AI-generated, 3D, code-rendered, screen capture and more), breaks down captions, sound and real footage, and writes a remake plan. For magic and story videos it also finds reveals, twists and mistakes, with frame-by-frame strips and slow motion. Needs the rea-video CLI (bash scripts/install_skill.sh). 逐镜头判断制作方式，拆字幕、声音和真实素材，给出复刻方案。需要本机装好 rea-video CLI。",
+    "developerName": "Jeevan V",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "logo": "./.codex-plugin/logo.png",
+    "composerIcon": "./.codex-plugin/logo.png",
+    "defaultPrompt": [
+      "Use rea-video to break down how this video was made: ~/Movies/ref.mp4",
+      "用 rea-video 拆解这条视频是怎么做的：~/Movies/ref.mp4",
+      "这条魔术视频是怎么变的？找出揭秘时刻：~/Movies/magic.mp4"
+    ]
+  }
+}

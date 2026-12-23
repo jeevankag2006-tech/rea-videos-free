@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#142b42"/></linearGradient></defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<g transform="translate(65 70)" fill="none" stroke="#61e2c3" stroke-width="5"><rect width="155" height="155" rx="32"/><path d="M46 38h63v80H46zM46 58h63M46 98h63" opacity=".6"/><path d="m66 65 34 13-34 15z" fill="#61e2c3" stroke="none"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="260" y="98" fill="#61e2c3" font-size="22" font-weight="bold" letter-spacing="5">TERMINAL-FIRST VIDEO INTELLIGENCE</text><text x="255" y="169" fill="#ffffff" font-size="62" font-weight="bold">REA Videos Free</text><text x="260" y="211" fill="#b4c6d9" font-size="25">Analyze every shot. Plan a remake. Create your own.</text><text x="260" y="250" fill="#61e2c3" font-size="18">COMMUNITY EDITION  /  JEEVAN V</text></g></svg>

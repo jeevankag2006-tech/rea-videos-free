@@ -1,0 +1,10 @@
+{
+  "style": "Vertical cinematic food photography, no logos.",
+  "scenes": [
+    {
+      "duration": 4,
+      "prompt": "Close-up of golden aloo patties frying in an Indian kitchen.",
+      "max_credits": 5
+    }
+  ]
+}

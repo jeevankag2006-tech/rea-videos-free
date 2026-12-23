@@ -1,0 +1,3 @@
+# Release verification
+
+During packaging (December 2026), Python source compilation, eight unit tests, the 60-second manifest dry run and FFmpeg assembly of the four-second synthetic clip passed in a Linux build environment. Shell scripts were checked with `bash -n`. No credit-consuming cloud calls were performed. Full upstream analysis dependencies (`onnxruntime` and `videomd`) were unavailable in that build environment, so the analysis engine was not end-to-end executed. The new macOS setup and GitHub publishing commands have not been run on the maintainer's Mac. The original maintainer-reported successful four-second gflow command is documented in MAC-SETUP.md; it does not validate every new manifest or provider configuration.
